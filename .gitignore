@@ -1,0 +1,12 @@
+# Local study material
+英语练习记录.md
+practice-*.wav
+practice/
+recordings/
+
+# Local configuration and packaged copies
+.env
+.env.*
+*.zip
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+interface:
+  display_name: "英语陪练"
+  short_description: "从身边的情境练听说读写，按你的回答纠错，再换个场景试一次"
+  default_prompt: "用 $yingyutu-english 带我练十分钟英语，从一个生活场景开始，每次让我先答一句。"
